@@ -5,7 +5,7 @@ namespace App\Models;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsToMany;
 
-class Books extends Model
+class Book extends Model
 {
     public function author(){
         return $this->belongsTo(Author::class);

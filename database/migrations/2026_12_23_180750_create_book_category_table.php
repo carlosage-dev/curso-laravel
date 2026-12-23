@@ -17,7 +17,7 @@ return new class extends Migration
 
             $table->unsignedBigInteger('book_id');
             $table->unsignedBigInteger('category_id');
-
+            $table->unique(['book_id', 'category_id']);
             $table->foreign('book_id')->references('id')->on('books');
             $table->foreign('category_id')->references('id')->on('categories');
 

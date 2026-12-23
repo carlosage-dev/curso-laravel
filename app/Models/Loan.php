@@ -6,9 +6,8 @@ use Illuminate\Database\Eloquent\Model;
 
 class Loan extends Model
 {
-    protected $table = "loabs";
 
     public function book(){
-        return $this->belongsTo(Books::class);
+        return $this->belongsTo(Book::class);
     }
 }

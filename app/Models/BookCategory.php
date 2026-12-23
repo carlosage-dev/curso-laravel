@@ -9,7 +9,7 @@ class BookCategory extends Model
     protected $table = 'book_category';
 
     public function book(){
-        return $this->belongsTo(Books::class);
+        return $this->belongsTo(Book::class);
     }
 
     public function category(){
